@@ -2,17 +2,12 @@ Hi I'm Alec Doran-Twyford Aka. Alectronic
 ==========================================================================================================================================
 Full-stack Software Engineer
 ----------------------------
-* 🌍  I'm based in London
+* 🌍  I'm based in Welwyn Garden City (Remote Engineer)
 * ✉️  You can contact me at [alec@alectronic.co](mailto:alec@alectronic.co)
 * 🚀  I'm currently at [Deliveroo](http://deliveroo.co.uk)
-* 🧠  I'm learning Go, Ruby, Typescript
+* 🧠  I specialize in Golang with experience in TypeScript, Java, Ruby, and VBA
 
-<a href="https://www.twitter.com/alectronic0" target="_blank" rel="noreferrer">
-    <img
-            src="https://img.shields.io/twitter/follow/alectronic0?logo=twitter&style=for-the-badge&color=ffffff&labelColor=1c1917"
-            alt="follow on twitter @alectronic0"
-    />
-</a>
+
 <a href="https://www.github.com/alectronic0" target="_blank" rel="noreferrer">
     <img
             src="https://img.shields.io/github/followers/alectronic0?logo=github&style=for-the-badge&color=ffffff&labelColor=1c1917"
@@ -132,74 +127,12 @@ Full-stack Software Engineer
                 alt="MongoDB"
         />
     </a>
-</p>
-
-### Socials
-<p>
-    <a href="https://www.facebook.com/alectronic0" target="_blank" rel="noreferrer">
+    <a href="https://www.microsoft.com/en-us/microsoft-365/excel/vba" target="_blank" rel="noreferrer">
         <img
-                src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg"
-                alt="follow on facebook @alectronic0"
-                width="32"
-                height="32"
-        />
-    </a>
-    <a href="https://www.instagram.com/alectronic0" target="_blank" rel="noreferrer">
-        <img
-                src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg"
-                alt="follow on instagram @alectronic0"
-                width="32"
-                height="32"
-        />
-    </a>
-    <a href="https://www.twitter.com/alectronic0" target="_blank" rel="noreferrer">
-        <img
-                src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg"
-                alt="follow on twitter @alectronic0"
-                width="32"
-                height="32"
-        />
-    </a>
-    <a href="https://www.linkedin.com/in/alectronic0" target="_blank" rel="noreferrer">
-        <img
-                src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg"
-                alt="connect on linkedin @alectronic0"
-                width="32"
-                height="32"
-        />
-    </a>
-    <a href="https://www.github.com/alectronic0" target="_blank" rel="noreferrer">
-        <img
-                src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg"
-                alt="follow on github @alectronic0"
-                width="32"
-                height="32"
-        />
-    </a>
-    <a href="https://www.stackoverflow.com/users/2893200" target="_blank"
-       rel="noreferrer">
-        <img
-                src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg"
-                alt="follow on stackoverflow @alectronic0"
-                width="32"
-                height="32"
-        />
-    </a>
-    <a href="https://www.youtube.com/c/alecdorantwyford" target="_blank"
-       rel="noreferrer">
-        <img
-                src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg"
-                alt="follow on youtube @alectronic0"
-                width="32"
-                height="32"
-        />
-    </a>
-    <a href="https://www.twitch.tv/alectronic0" target="_blank" rel="noreferrer">
-        <img
-                src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch.svg"
-                alt="follow on twitch @alectronic0"
-                width="32"
-                height="32"
+                src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vba-colored.svg"
+                width="36"
+                height="36"
+                alt="VBA"
         />
     </a>
 </p>
